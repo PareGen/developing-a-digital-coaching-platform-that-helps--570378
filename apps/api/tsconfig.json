@@ -28,7 +28,11 @@
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["src/*"],
+      "@saas-template/database": ["../../packages/database/src/index.ts"],
+      "@saas-template/database/*": ["../../packages/database/src/*"],
+      "@saas-template/core": ["../../packages/core/src/index.ts"],
+      "@saas-template/core/*": ["../../packages/core/src/*"]
     }
   },
   "include": ["src/**/*"],

@@ -17,10 +17,13 @@ import { Project, User } from '@saas-template/database';
         synchronize: false,
         logging: configService.get<string>('NODE_ENV') === 'development',
         autoLoadEntities: true,
-        ssl: configService.get<string>('NODE_ENV') === 'production' ? { rejectUnauthorized: false } : false,
+        ssl:
+          configService.get<string>('NODE_ENV') === 'production'
+            ? { rejectUnauthorized: false }
+            : false,
       }),
       inject: [ConfigService],
     }),
   ],
 })
-export class DatabaseModule {}
+export class DatabaseModule { }
